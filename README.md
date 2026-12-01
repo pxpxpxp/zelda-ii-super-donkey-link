@@ -12,4 +12,6 @@ Apply the patch to the matching unmodified 4 MiB SNES port. It is not a patch fo
 
 The updated showcase and sprite close-up show the exact downloadable beta in North Palace, not the earlier preview.
 
+[Grassland parallax highlight](https://pxpxpxp.github.io/zelda-ii-super-donkey-link/#parallax) shows a real encounter and two frames from the downloadable beta.
+
 Patch application matches the Scenic Towns build byte for byte. Full playthrough and MiSTer/PVM validation remain open. The beta includes Mode 7 encounter zoom for supported transitions. The western path encounter was verified in bsnes.
