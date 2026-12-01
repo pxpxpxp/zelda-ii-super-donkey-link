@@ -12,4 +12,4 @@ Apply the patch to the matching unmodified 4 MiB SNES port. It is not a patch fo
 
 The updated showcase and sprite close-up show the exact downloadable beta in North Palace, not the earlier preview.
 
-Patch application matches the Scenic Towns build byte for byte. Full playthrough and MiSTer/PVM validation remain open. The beta includes Mode 7 encounter zoom for supported transitions. The western path encounter was verified in bsnes. The full-overworld camera animation is a separate prototype, not a playable beta feature.
+Patch application matches the Scenic Towns build byte for byte. Full playthrough and MiSTer/PVM validation remain open. The beta includes Mode 7 encounter zoom for supported transitions. The western path encounter was verified in bsnes.
