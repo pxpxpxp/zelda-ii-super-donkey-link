@@ -1,18 +1,13 @@
 # Zelda II: Super Donkey Link
 
-A 16-bit visual overhaul of Zelda II for SNES, featuring a redesigned Link, richer environments and multilayer parallax scrolling.
+**Scenic Towns Beta** is a 16-bit visual overhaul for the Zelda II SNES port. It redraws Link, reimagines North Palace and other side-scrolling scenery, and gives all eight towns their own look.
 
-## Features
+[Project showcase and gallery](https://pxpxpxp.github.io/zelda-ii-super-donkey-link/) · [Download the BPS](https://pxpxpxp.github.io/zelda-ii-super-donkey-link/assets/Zelda-II-Super-Donkey-Link-Scenic-Towns-Beta.bps)
 
-- Redesigned Link sprites, character poses and sword alignment.
-- Updated lives-screen icon and throne room.
-- Enhanced grasslands, forests, mountains, canyons and towns.
-- Layered backgrounds that add depth to side-scrolling exploration.
+Apply the patch to the matching unmodified 4 MiB SNES port. It is not a patch for the original NES game or an already-modified build.
 
-[Project website](https://pxpxpxp.github.io/zelda-ii-super-donkey-link/)
+- Base SHA-256: `afc824e578ec74d55d124a2e4f6e558f9d70e6f9a96ce35c3489af33f07cd6ee`
+- Output SHA-256: `5e405da50da98709fadc1eefab9de1404ec7defc96ba84922ddf3ab7f7810775`
+- BPS SHA-256: `f79456f4b2674c1bb292de05fd784fca918d0b17bb6455610fedc7d030540eaf`
 
-## Beta downloads
-
-**Beta — work in progress.** Playable patch downloads are not yet published. Expect visual glitches and incomplete features; hardware compatibility is not fully validated. Back up your saves before testing.
-
-Related project: [Zelda II Redux SNES](https://github.com/pxpxpxp/zelda-ii-redux-snes), focused on gameplay and quality-of-life improvements.
+Patch application matches the Scenic Towns build byte for byte. Full playthrough and MiSTer/PVM validation remain open. The Mode 7 GIF demonstrates a separate experimental prototype.
