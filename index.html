@@ -8,25 +8,42 @@
 :root{color-scheme:dark;--bg:#101914;--panel:#19271e;--ink:#f0efdc;--muted:#b9c8b8;--green:#d5eb9d;--gold:#e9c788;--line:#3e5547}*{box-sizing:border-box}body{margin:0;color:var(--ink);background:radial-gradient(ellipse at top,#243c2e,var(--bg) 48rem);font:16px/1.6 system-ui,sans-serif}main,footer{width:min(1080px,calc(100% - 36px));margin:auto}header{padding:72px 0 42px;border-bottom:1px solid var(--line)}.eyebrow,.beta{font:bold .85rem/1.8 ui-monospace,monospace;letter-spacing:.12em;color:var(--gold)}.beta{border:1px solid;padding:2px 8px;margin-right:8px}h1,h2,h3{line-height:1.12;color:var(--green);margin:0 0 .55em}h1{font-size:clamp(2.8rem,9vw,6rem);letter-spacing:-.05em;margin-top:.25em}h2{font-size:clamp(1.65rem,4.1vw,2.65rem)}h3{font-size:1.15rem}p{max-width:72ch}header p{font-size:1.16rem;color:var(--muted)}nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}a{color:var(--green);text-underline-offset:.2em}a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}.button,button{display:inline-block;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:7px;padding:.55em .9em;text-decoration:none;font:inherit;cursor:pointer}.primary{background:var(--green);color:#132014;font-weight:750;border-color:var(--green)}section{padding:38px 0;border-bottom:1px solid var(--line)}figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:8px;overflow:hidden}figure img,video{display:block;width:100%;height:auto;image-rendering:pixelated}video{background:#090e0b;aspect-ratio:16/9;border:1px solid var(--line);border-radius:8px}figcaption{padding:9px 13px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.towns{grid-template-columns:repeat(4,minmax(0,1fr))}.muted,footer{color:var(--muted)}.mode{width:min(100%,416px);image-rendering:pixelated;display:block;border:1px solid var(--line);border-radius:7px;margin-bottom:10px}code{overflow-wrap:anywhere;color:var(--gold)}summary{cursor:pointer}footer{padding:23px 0 45px}@media(max-width:760px){.towns{grid-template-columns:repeat(2,minmax(0,1fr))}header{padding-top:45px}}@media(max-width:430px){.compare{grid-template-columns:1fr}}
 
 .parallax{padding:clamp(20px,4vw,38px);border:1px solid var(--line);border-radius:14px;background:linear-gradient(145deg,#253a2c,var(--panel) 60%)}.parallax p{margin:.5em 0 1.15em}.parallax-layout{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(14px,3vw,26px);align-items:start}.parallax video{aspect-ratio:8/7;border:0;border-radius:0}.parallax figure{background:var(--bg)}.parallax-copy{padding-top:8px}.parallax-copy h3{font-size:1.35rem}.layer-rates{display:grid;gap:7px;margin:0 0 12px}.layer-rates div{display:flex;justify-content:space-between;gap:10px;background:var(--bg);border-left:3px solid var(--gold);padding:8px 12px;border-radius:4px}.layer-rates dd{margin:0;color:var(--green);white-space:nowrap;font-variant-numeric:tabular-nums}.parallax-stills{margin-top:18px}.parallax-stills img{aspect-ratio:8/7}.parallax-note{font-size:.9rem}@media(max-width:690px){.parallax-layout{grid-template-columns:minmax(0,1fr)}.parallax-copy{padding-top:0}}@media(max-width:365px){.parallax-stills{grid-template-columns:minmax(0,1fr)}}
+@font-face{font-family:OrangeKid;src:url("assets/orange-kid.otf") format("opentype");font-display:swap}
+h1,h2,h3,.towns strong{font-family:OrangeKid,monospace;font-weight:400;letter-spacing:0}
+h1{font-size:clamp(2rem,10vw,7rem);line-height:.96;margin-bottom:.2em}
+h2{font-size:clamp(2rem,6vw,3.4rem);margin-bottom:.35em}
+.parallax-copy h3,.towns strong{font-size:1.6rem;line-height:1.2}
+header{padding:36px 0 28px}
+#link img{max-width:512px;margin:auto}
+#link .grid{max-width:1042px}
+.mode{height:auto;width:min(100%,512px)}
+button[hidden]{display:none}
 </style>
 </head>
 <body><main>
-<header><div class="eyebrow"><span class="beta">BETA</span> SNES VISUAL OVERHAUL</div><h1>Zelda II:<br>Super Donkey Link</h1><p>A new look for Link and the places he explores: the native SNES Donkey Link sprite, a rebuilt throne room, layered scenery, and eight reimagined towns.</p>
-<nav aria-label="On this page"><a class="button primary" href="#download">Download the beta</a><a class="button" href="#showcase">Watch showcase</a><a class="button" href="#parallax">Parallax</a><a class="button" href="#towns">Explore the towns</a><a class="button" href="#mode7">Mode 7</a></nav></header>
-<section id="showcase"><h2>See it in motion</h2><p>See the native Donkey Link sprite up close and in motion in North Palace, captured from the downloadable beta in bsnes. The grassland, forest, and Rauru clips are development footage.</p><video controls playsinline preload="metadata" poster="assets/donkey-link-showcase-poster.png"><source src="assets/donkey-link-showcase-v2.mp4" type="video/mp4"><track kind="captions" label="English" srclang="en" src="assets/showcase.vtt"></video><p class="muted"><a href="assets/donkey-link-showcase-v2.mp4">Open the MP4</a> · Emulator footage, not a MiSTer hardware test.</p></section>
-<section id="link"><h2>The native Donkey Link sprite</h2><p>This is Donkey Link in North Palace, captured from the exact downloadable beta. The close-up enlarges the original pixels without smoothing or redrawing the sprite.</p><div class="grid compare">
-<figure><a href="assets/donkey-link-north-palace.png"><img src="assets/donkey-link-north-palace.png" alt="Donkey Link in the redesigned North Palace throne room" width="512" height="448" loading="lazy"></a><figcaption>North Palace · Scenic Towns Beta</figcaption></figure>
-<figure><a href="assets/donkey-link-sprite-closeup.png"><img src="assets/donkey-link-sprite-closeup.png" alt="Enlarged pixels of the native Donkey Link sprite in the same frame" width="480" height="456" loading="lazy"></a><figcaption>Donkey Link · pixel close-up</figcaption></figure>
+<header><div class="eyebrow"><span class="beta">BETA</span> SNES VISUAL OVERHAUL</div><h1>Zelda II:<br>Super Donkey Link</h1><p>Explore eight reimagined towns, a rebuilt North Palace and rolling grasslands with a redesigned Link in the Zelda II SNES port.</p>
+<nav aria-label="On this page"><a class="button primary" href="#download">Download the beta</a><a class="button" href="#showcase">Watch showcase</a><a class="button" href="#link">Before &amp; after</a><a class="button" href="#parallax">Grasslands</a><a class="button" href="#towns">Explore the towns</a><a class="button" href="#mode7">Mode 7</a></nav></header>
+<section id="showcase"><h2>Scenic Towns BETA in motion</h2>
+<video controls playsinline preload="metadata" poster="assets/showcase.png" aria-label="Scenic Towns BETA showcase" aria-describedby="reel-info"><source src="assets/scenic-towns.mp4" type="video/mp4"></video>
+<p id="reel-info">Watch Link cross North Palace, see the grassland hills scroll past and zoom into a battle before touring all eight towns.</p>
+<p class="muted"><a href="assets/scenic-towns.mp4" download>Download the reel</a> · 24 seconds · Silent · Emulator captures</p>
+<details><summary>More gameplay with sound</summary><p>North Palace shows the beta. Grassland, forest and Rauru footage comes from development builds.</p>
+<video controls playsinline preload="none" poster="assets/donkey-link-showcase-poster.png" aria-label="Extended gameplay with sound"><source src="assets/donkey-link-showcase-v2.mp4" type="video/mp4"><track kind="captions" label="English" srclang="en" src="assets/showcase.vtt"></video></details></section>
+<section id="link"><h2>North Palace before &amp; after</h2>
+<p>Compare Link’s silhouette, the stonework and the gold trim on the stairs. <a href="assets/donkey-link-sprite-closeup.png">See Link up close</a>.</p>
+<div class="grid compare">
+<figure><a href="assets/link-before.png"><img src="assets/link-before.png" width="512" height="448" loading="lazy" alt="Original Link on the plain red steps in North Palace"></a><figcaption>Before · Original SNES port</figcaption></figure>
+<figure><a href="assets/donkey-link-north-palace.png"><img src="assets/donkey-link-north-palace.png" width="512" height="448" loading="lazy" alt="Redesigned Link between banners on gold-trimmed steps"></a><figcaption>After · Scenic Towns BETA</figcaption></figure>
 </div></section>
 <section id="parallax"><div class="parallax">
 <div class="eyebrow">SCENIC TOWNS BETA · GAMEPLAY HIGHLIGHT</div>
 <h2>Grassland parallax</h2>
-<p>Watch the blue ridge drift behind the rolling hills while the nearest scenery moves fastest. This is real side-scrolling gameplay from the downloadable beta, not a web animation.</p>
+<p>Watch the blue ridge drift behind the rolling hills while the nearest scenery moves fastest.</p>
 <div class="parallax-layout">
 <figure><video controls playsinline preload="none" width="768" height="672" poster="assets/parallax-grasslands-start.png" aria-label="Grassland parallax gameplay"><source src="assets/parallax-grasslands-beta.mp4" type="video/mp4"><a href="assets/parallax-grasslands-beta.mp4">Open the gameplay clip</a></video><figcaption>Grassland encounter · bsnes capture · silent clip</figcaption></figure>
 <div class="parallax-copy"><h3>Three depths, three speeds</h3>
 <dl class="layer-rates"><div><dt>Distant blue ridge</dt><dd>9 px</dd></div><div><dt>Middle hills</dt><dd>19 px</dd></div><div><dt>Near slopes</dt><dd>39 px</dd></div></dl>
-<p class="parallax-note muted">Measured horizontal shifts between the two beta frames below, one second apart. These are pixel distances in this clip, not fixed speeds.</p>
+<p class="parallax-note muted">Distance each layer moves in one second between these two frames.</p>
 </div></div>
 <div class="grid parallax-stills">
 <figure><a href="assets/parallax-grasslands-start.png"><img src="assets/parallax-grasslands-start.png" alt="Grassland at the start of the scrolling comparison" width="512" height="448" loading="lazy"></a><figcaption>At the start</figcaption></figure>
@@ -41,14 +58,14 @@
 <figure><a href="assets/darunia.png"><img src="assets/darunia.png" alt="Highland ridges in Darunia" width="512" height="448" loading="lazy"></a><figcaption><strong>Darunia</strong><br><small>Highland ridges</small></figcaption></figure>
 <figure><a href="assets/old-kasuto.png"><img src="assets/old-kasuto.png" alt="Abandoned town at dusk in Old Kasuto" width="512" height="448" loading="lazy"></a><figcaption><strong>Old Kasuto</strong><br><small>Abandoned town at dusk</small></figcaption></figure>
 <figure><a href="assets/new-kasuto.png"><img src="assets/new-kasuto.png" alt="Wooded hills and cottages in New Kasuto" width="512" height="448" loading="lazy"></a><figcaption><strong>New Kasuto</strong><br><small>Wooded hills and cottages</small></figcaption></figure>
-</div><p class="muted">Native emulator captures from the town milestones and cumulative build.</p></section>
-<section id="mode7"><h2>Mode 7 encounter zoom</h2><p>The beta already uses Mode 7 for supported encounters. This capture is from the exact patched build, slowed to half speed. The western path encounter was checked in bsnes; not every route or real hardware has been verified.</p>
+</div><p class="muted">Captured in an emulator during development and in the combined build.</p></section>
+<section id="mode7"><h2>Mode 7 encounter zoom</h2><p>Watch the western path zoom into battle at half speed. This encounter was tested in bsnes. Other routes may vary.</p>
 <img class="mode" id="encounter-image" src="assets/mode-7-encounter-still.png" width="256" height="224" loading="lazy" alt="Western path encounter in the Scenic Towns Beta"><button type="button" id="encounter-play" aria-pressed="false" hidden>Play encounter</button> <a href="assets/mode-7-encounter.gif">Open encounter GIF</a>
 </section>
-<section id="download"><h2>Download Scenic Towns Beta</h2><p>Apply this BPS patch to the matching unmodified <em>Zelda II: The Adventure of Link</em> SNES port. It does not apply to the NES version or to an already-patched build. Back up your saves before trying the beta.</p>
-<p><a class="button primary" href="assets/Zelda-II-Super-Donkey-Link-Scenic-Towns-Beta.bps" download>Download BPS · 467 KB</a></p>
+<section id="download"><h2>Download Scenic Towns Beta</h2><p>Use a BPS patcher to apply the download to a clean 4 MiB copy of the <em>Zelda II</em> SNES port. Save the result as a new file. The NES game and previously patched copies won’t work. Back up your saves first.</p>
+<p><a class="button primary" href="assets/Zelda-II-Super-Donkey-Link-Scenic-Towns-Beta.bps" download>Download BPS · 467 KiB</a></p>
 <p class="muted">The patch was checked against the exact Scenic Towns build. Full playthrough and MiSTer/PVM testing are not complete.</p>
 <details><summary>Verify your base file (SHA-256)</summary><p>Base: <code>afc824e578ec74d55d124a2e4f6e558f9d70e6f9a96ce35c3489af33f07cd6ee</code><br>Patch: <code>f79456f4b2674c1bb292de05fd784fca918d0b17bb6455610fedc7d030540eaf</code><br>Output: <code>5e405da50da98709fadc1eefab9de1404ec7defc96ba84922ddf3ab7f7810775</code></p></details></section>
-</main><footer><a href="https://github.com/pxpxpxp/zelda-ii-super-donkey-link">Project on GitHub</a> · Super Donkey Link is a separate visual overhaul.</footer>
+</main><footer><a href="https://github.com/pxpxpxp/zelda-ii-super-donkey-link">Project on GitHub</a> · Orange Kid by Typodermic Fonts (CC0)</footer>
 <script>for(const [id,motion,still,label] of [['encounter','mode-7-encounter.gif','mode-7-encounter-still.png','encounter']]){const play=document.querySelector('#'+id+'-play'),pic=document.querySelector('#'+id+'-image');play.hidden=false;play.addEventListener('click',()=>{const on=play.getAttribute('aria-pressed')!=='true';pic.src='assets/'+(on?motion:still);play.setAttribute('aria-pressed',String(on));play.textContent=(on?'Stop ':'Play ')+label;});}</script>
 </body></html>

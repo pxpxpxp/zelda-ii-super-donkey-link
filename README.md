@@ -10,8 +10,6 @@ Apply the patch to the matching unmodified 4 MiB SNES port. It is not a patch fo
 - Output SHA-256: `5e405da50da98709fadc1eefab9de1404ec7defc96ba84922ddf3ab7f7810775`
 - BPS SHA-256: `f79456f4b2674c1bb292de05fd784fca918d0b17bb6455610fedc7d030540eaf`
 
-The updated showcase and sprite close-up show the exact downloadable beta in North Palace, not the earlier preview.
+[Watch the 24-second reel](https://pxpxpxp.github.io/zelda-ii-super-donkey-link/assets/scenic-towns.mp4) or [compare North Palace](https://pxpxpxp.github.io/zelda-ii-super-donkey-link/#link). The reel uses integer-scaled emulator captures and Orange Kid by Typodermic Fonts (CC0). The Mode 7 segment shortens the loading pause. The gallery includes development captures.
 
-[Grassland parallax highlight](https://pxpxpxp.github.io/zelda-ii-super-donkey-link/#parallax) shows a real encounter and two frames from the downloadable beta.
-
-Patch application matches the Scenic Towns build byte for byte. Full playthrough and MiSTer/PVM validation remain open. The beta includes Mode 7 encounter zoom for supported transitions. The western path encounter was verified in bsnes.
+The western path encounter was tested in bsnes. Full playthrough and MiSTer/PVM testing remain open.
